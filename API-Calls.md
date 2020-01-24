@@ -4,3 +4,4 @@
 - [[Services]]
 - [[processes]]
 - [[Version]]
+- [[SystemInfo]]
