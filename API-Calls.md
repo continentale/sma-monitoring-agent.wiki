@@ -1,1 +1,2 @@
 - [[DiskUsage]]
+- [[CPUUsage]]
