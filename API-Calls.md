@@ -1,2 +1,3 @@
 - [[DiskUsage]]
 - [[CPUUsage]]
+- [[MemUsage]]
