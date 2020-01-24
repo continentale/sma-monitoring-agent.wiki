@@ -1,6 +1,6 @@
 ## Memory-Usage:
 
-  `* http://ik4sv01.continentale.loc:10240/api/memusage`
+  `* http://<servername>:10240/api/memusage`
 
 Returns memory usage:
 
