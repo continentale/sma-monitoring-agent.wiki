@@ -3,3 +3,4 @@
 - [[MemUsage]]
 - [[Services]]
 - [[processes]]
+- [[Version]]
