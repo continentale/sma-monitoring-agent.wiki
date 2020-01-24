@@ -2,3 +2,4 @@
 - [[CPUUsage]]
 - [[MemUsage]]
 - [[Services]]
+- [[processes]]
