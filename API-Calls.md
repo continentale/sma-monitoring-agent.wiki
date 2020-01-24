@@ -1,3 +1,4 @@
 - [[DiskUsage]]
 - [[CPUUsage]]
 - [[MemUsage]]
+- [[Services]]
