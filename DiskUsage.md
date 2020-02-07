@@ -10,6 +10,17 @@ in order to query a specific drive (e.g. c:) use the name attribute
 
 **JSON:**
 
-<code>
-[{"Name":"C:","FreeSpace":"37644603392","Size":"53317988352"},{"Name":"D:","FreeSpace":"4903669760","Size":"32211202048"}]
-</code>
+```json
+[
+  {
+    "Name": "C:",
+    "FreeSpace": "37644603392",
+    "Size": "53317988352"
+  },
+  {
+    "Name": "D:",
+    "FreeSpace": "4903669760",
+    "Size": "32211202048"
+  }
+]
+```

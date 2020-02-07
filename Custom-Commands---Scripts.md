@@ -6,24 +6,24 @@ With a custom command it is possible to extend the SMA-MonitoringAgent with cust
 
 To add a custom script you can edit the agent.ini and add the script:
 
-<code>
+```ini
 [commands]
 uptime = scripts\uptime.exe
-</code>
+```
 
 **%name%** = executable programm
 
 ## the REST-API query:
 
-<code>
+```bash
 http://<servername>:1024/api/exec?name=%name%
-</code>
+```
 
 ### Example:
 
-<code>
+```bash
 http://<servername>:1024/api/exec?name=uptime
-</code>
+```
 
 The programs / scripts in the script folder should return a nagios / icinga compliant output:
 
@@ -34,26 +34,26 @@ The programs / scripts in the script folder should return a nagios / icinga comp
 
 #### simple Batch (cmd/bat)
 
-<code>
+```ini
 exit_tester = scripts\exit_code_tester.cmd
-</code>
+```
 
 #### VBScript 
 
-<code>
+```ini
 checkrdscals = cscript /nologo scripts\check_rds_cals.vbs
-</code>
+```
 
 #### Powershell-Script 
 
-<code>
+```ini
 checkcerts = powershell.exe -File ./scripts\Check-Certificate.ps1
-</code>
+```
 
 #### Windows Executable 
 
-<code>
+```ini
 uptime = scripts\uptime.exe
-</code>
+```
 
 

@@ -6,6 +6,13 @@ Returns memory usage:
 
 **JSON:**
 
-<code>
-[{"TotalVisibleMemorySize":4193844,"FreePhysicalMemory":2728196,"TotalVirtualMemorySize":4914740,"FreeVirtualMemory":2999392}]
-</code>
+```json
+[
+  {
+    "TotalVisibleMemorySize": 4193844,
+    "FreePhysicalMemory": 2728196,
+    "TotalVirtualMemorySize": 4914740,
+    "FreeVirtualMemory": 2999392
+  }
+]
+```

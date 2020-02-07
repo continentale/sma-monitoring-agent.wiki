@@ -6,6 +6,15 @@ Returns overall CPU usage by the system per core.
 
 **JSON**
 
-<code>
-[{"LoadPercentage":1,"Name":"Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz"},{"LoadPercentage":1,"Name":"Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz"}]
-</code>
+```json
+[
+  {
+    "LoadPercentage": 1,
+    "Name": "Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz"
+  },
+  {
+    "LoadPercentage": 1,
+    "Name": "Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz"
+  }
+]
+```
