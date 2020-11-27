@@ -79,6 +79,6 @@ Here you can define your variables which are store in the memory.
 
 A URL example is the following:
 
-http://sma-win01:10240/api/exec?name=exit_tester_dominik&args=1&args=2&args=3&args=$DATE$&args=$JSON$&args=$temporary$&variables=true
+http://localhost:10240/api/exec?name=exit_tester_dominik&args=1&args=2&args=3&args=$DATE&args=$JSON&args=$temporary&variables=true
 
 The variables parameter is necessary to store values in the memory. If you only take values from the file you don't need specify this field.
